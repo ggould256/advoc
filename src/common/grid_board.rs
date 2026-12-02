@@ -362,7 +362,7 @@ where BoardContent: Copy + Debug + PartialEq,
         )
     }
 
-    pub fn iter(&self) -> BoardIterator<BoardContent> {
+    pub fn iter(&self) -> BoardIterator<'_, BoardContent> {
         BoardIterator {
             board: self,
             current_x: 0,

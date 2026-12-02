@@ -6,6 +6,7 @@ mod day5;
 mod day6;
 mod day7;
 mod day8;
+mod day9;
 
 type SolutionFn = fn(Option<String>) -> i64;
 const NAME_TO_FN : &[(&str, SolutionFn)] = &[
@@ -26,6 +27,8 @@ const NAME_TO_FN : &[(&str, SolutionFn)] = &[
     ("day8example", day8::solution_a_example),
     ("day8a", day8::solution_a),
     ("day8b", day8::solution_b),
+    ("day9a", day9::solution_a),
+    ("day9b", day9::solution_b),
 ];
 
 pub fn run_solution(name: &str, input: Option<String>) -> i64 {
