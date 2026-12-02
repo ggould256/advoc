@@ -5,8 +5,6 @@ edition = "2024"
 
 [dev-dependencies]
 const_format = "~0.2"
-multisets = "~0.0"
-unordered-pair = "~0.2"
 
 [dependencies]
 num = "~0.4"
